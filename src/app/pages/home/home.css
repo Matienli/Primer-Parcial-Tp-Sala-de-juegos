@@ -1,0 +1,31 @@
+.page-enter {
+  animation: fadeInUp 0.5s ease both;
+}
+
+.tracking {
+  letter-spacing: 0.08em;
+}
+
+.hero-card {
+  background: linear-gradient(145deg, #f8fafc 0%, #eef2ff 100%);
+  animation: floaty 6s ease-in-out infinite;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.maintenance-msg {
+  font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+  line-height: 1.4;
+}
+
+.game-list li + li {
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,27 @@
+.bg-gradient {
+  background: linear-gradient(120deg, #ffffff 0%, #e8eef5 55%, #dde5ee 100%);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #000 !important;
+}
+
+.brand-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  background: rgba(0, 0, 0, 0.08);
+  color: #000;
+  font-size: 1.25rem;
+}
+
+.navbar .nav-link.active {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+  color: #000 !important;
+}
+
+.page-shell {
+  min-height: calc(100vh - 10rem);
+}

@@ -1,0 +1,11 @@
+.page-enter {
+  animation: fadeInUp 0.45s ease both;
+}
+
+.profile-card img {
+  object-fit: cover;
+}
+
+.tracking {
+  letter-spacing: 0.08em;
+}
