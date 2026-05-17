@@ -18,16 +18,29 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <nav class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto gap-lg-1">
+      <ul class="navbar-nav ms-auto gap-lg-1 align-items-lg-center">
         <li class="nav-item">
           <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" routerLink="/login" routerLinkActive="active">Login</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" routerLink="/registro" routerLinkActive="active">Registro</a>
-        </li>
+        @if (!auth.isLoggedIn()) {
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/login" routerLinkActive="active">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/registro" routerLinkActive="active">Registro</a>
+          </li>
+        } @else {
+          <li class="nav-item py-2 py-lg-0">
+            <span class="navbar-text small fw-semibold me-lg-2">
+              <i class="bi bi-person-check me-1 text-primary"></i>{{ auth.user()?.username }}
+            </span>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="btn btn-sm btn-outline-danger ms-lg-1" (click)="cerrarSesion()">
+              Salir
+            </button>
+          </li>
+        }
         <li class="nav-item">
           <a class="nav-link" routerLink="/quien-soy" routerLinkActive="active">Quién soy</a>
         </li>

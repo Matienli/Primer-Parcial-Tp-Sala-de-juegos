@@ -1,3 +1,7 @@
 .page-enter {
   animation: fadeInUp 0.45s ease both;
 }
+
+.quick-login-card {
+  background: linear-gradient(160deg, #f8fafc 0%, #f1f5f9 100%);
+}
